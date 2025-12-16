@@ -1,0 +1,695 @@
+* {
+    margin: 0;
+    font-family: "Noto Sans", sans-serif;
+}
+
+.sidebar-header {
+    background-color: #2b343be3;
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.sidebar-header .logo {
+    margin: 20px;
+    color: white;
+}
+
+.sidebar-header .highlight {
+    color: #4bcaff;
+}
+
+.sidebar-header nav {
+    margin: 20px;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    padding: 0;
+}
+
+.nav-menu .active {
+    color: #4bcaff;
+    border: 2px solid;
+    padding: 5px;
+}
+
+aside {
+    background-image: url(../assets/images/Fondo.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.hero {
+    text-align: center;
+    align-items: center;
+    padding: 200px 0;
+    font-size: 15px;
+    color: white;
+}
+
+.hero h1 .hero-top,
+.hero h1 .hero-bottom {
+    background-color: #2b343ba9;
+    font-weight: lighter;
+    line-height: 70px;
+    padding: 10px;
+    display: inline-block;
+}
+
+.services-section {
+    display: block;
+    width: 100%;
+}
+
+.services-grid {
+    background-color: #4bcaff;
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(4, 300px);
+    justify-content: center;
+    column-gap: 20px;
+    align-items: center;
+    padding: 50px;
+}
+
+.service-card {
+    text-align: start;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.portfolio-section {
+    display: grid;
+}
+
+.portfolio-header {
+    background-color: white;
+    display: grid;
+    grid-template-columns: 650px 600px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px;
+    margin-top: 50px;
+}
+
+.portfolio-title h2 {
+    color: #a7aeb2;
+    font-weight: 500;
+    border-bottom: 5px solid #a7aeb2;
+    width: 50px;
+}
+
+.portfolio-filter .filter-menu {
+    display: flex;
+    gap: 55px;
+    list-style: none;
+    padding: 0;
+}
+
+.filter-menu .active {
+    color: #4bcaff;
+    border: 2px solid;
+    padding: 5px;
+}
+
+.portfolio-grid {
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(4, 300px);
+    justify-content: center;
+    gap: 30px;
+    align-items: center;
+    text-align: center;
+    padding: 50px;
+}
+
+.about-section {
+    display: grid;
+    grid-template-columns: 600px 600px;
+    justify-content: center;
+    gap: 50px;
+    background-color: #515f67;
+    padding: 50px 0;
+}
+
+.about-left {
+    color: white;
+    align-self: center;
+}
+
+.about-left h2 {
+    margin-bottom: 5px;
+    font-weight: lighter;
+}
+
+.about-left h3 {
+    color: #515f67;
+    border-top: 5px solid #a7aeb2;
+    width: 50px;
+}
+
+.btn-visit {
+    margin-top: 10px;
+    font-weight: 700;
+    border: 4px solid #3c474d;
+    color: #3c474d;
+    background-color: transparent;
+    padding: 10px 20px;
+}
+
+.about-right img {
+    width: 100%;
+    height: 100%;
+}
+
+.twitter-section {
+    display: grid;
+    grid-template-columns: 1250px;
+    justify-content: center;
+    background-color: #4bcaff;
+    padding: 50px 0;
+    color: rgba(255, 255, 255, 0.65);
+}
+
+.twitter-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.twitter-header h2 {
+    border-bottom: 2px solid white;
+    width: 50px;
+    font-weight: lighter;
+    color: white;
+}
+
+.twitter-section p {
+    font-size: 25px;
+}
+
+.twitter-link {
+    color: white;
+}
+
+.team-section {
+    background-image: url(../assets/images/bg_whoIs.png);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    display: grid;
+    grid-template-rows: 100px 200px;
+    justify-content: center;
+    color: #edeff0;
+    padding: 50px 0;
+}
+
+.team-title {
+    display: flex;
+    align-items: center;
+}
+
+.team-title h2 {
+    font-weight: 300;
+}
+
+.highlight-border {
+    border-bottom: 5px solid;
+}
+
+.team-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.team-left,
+.team-right {
+    width: 45%;
+}
+
+.team-social img {
+    padding-top: 40px;
+}
+
+.testimonials-section {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: 1200px;
+    padding: 50px 0;
+    gap: 20px;
+    color: rgb(79, 79, 79);
+}
+
+.testimonials-header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.testimonials-header h2 {
+    border-bottom: 5px solid black;
+    font-weight: 400;
+    width: 50px;
+}
+
+.testimonials-header img {
+    width: 40px;
+    height: 30px;
+}
+
+.testimonial-content {
+    font-size: 25px;
+}
+
+.testimonial-author {
+    color: #24bdff;
+    margin-top: 50px;
+    font-size: 20px;
+}
+
+.contact-section {
+    display: grid;
+    color: white;
+    justify-content: center;
+    grid-template-columns: 1200px;
+    padding: 50px 0;
+    background-image: url(../assets/images/bg_contact.png);
+}
+
+.contact-container .contact-info {
+    display: flex;
+    justify-content: space-between;
+}
+
+.contact-container input {
+    font-size: 30px;
+    background-color: transparent;
+    border: 2px solid white;
+    padding: 10px;
+}
+
+.contact-details {
+    margin-left: 150px;
+}
+
+.contact-message input {
+    font-size: 50px;
+    height: 200px;
+}
+
+.contact-submit button {
+    margin-top: 20px;
+    padding: 20px 100px;
+    border: none;
+    color: white;
+    background-color: #24bdff;
+}
+
+.footer-section {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: 1200px;
+    padding: 50px 0;
+    background-color: #2f3a41;
+    color: #49565e;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-left {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.footer-menu {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    padding: 0;
+}
+
+.footer-menu li {
+    border-right: 1px solid #49565e;
+    color: #49565e;
+    padding-right: 20px;
+}
+
+@media (min-width:352px) and (max-width:480px) {
+    .sidebar-header {
+        flex-direction: column;
+    }
+    .nav-menu {
+        justify-content: center;
+        margin: 0;
+        flex-direction: column;
+    }
+    .portfolio-header {
+        grid-template-columns: 150px;
+    }
+    .portfolio-title,
+    .portfolio-filter {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        justify-content: center;
+        font-size: 7px;
+    }
+    .services-grid {
+        grid-template-columns: 300px;
+        gap: 100px;
+        padding-bottom: 100px;
+    }
+    .portfolio-grid {
+        grid-template-columns: 100px;
+        width: 40%;
+        gap: 50px;
+    }
+    .portfolio-title h2 {
+        width: 15%;
+    }
+    .about-section {
+        grid-template-columns: 300px;
+        width: 100%;
+    }
+    .twitter-section {
+        grid-template-columns: 300px;
+    }
+    .team-section {
+        display: flex;
+        flex-direction: column;
+        grid-template-columns: 200px;
+    }
+    .team-content {
+        width: 50%;
+        flex-direction: column;
+        margin-left: 50px;
+        padding: 20px 0 140px;
+    }
+    .team-title {
+        margin-left: 50px;
+    }
+    .team-social {
+        width: 200px;
+    }
+    .team-right {
+        width: 240px;
+        height: 308px;
+        margin-left: 50px;
+    }
+    .testimonials-section {
+        grid-template-columns: 300px;
+    }
+    .contact-section {
+        grid-template-columns: 300px;
+    }
+    .contact-info {
+        flex-direction: column;
+        padding: 20px 0;
+    }
+    .contact-container input {
+        font-size: 15px;
+    }
+    .contact-details {
+        margin-left: 0px;
+    }
+    .contact-submit button {
+        padding: 10px 100px;
+    }
+    .contact-message input {
+        font-size: 50px;
+        height: 150px;
+    }
+    .footer-section {
+        grid-template-columns: 40px;
+        display: flex;
+        gap: 0;
+    }
+    .footer-menu {
+        font-size: 11px;
+    }
+}
+
+@media (min-width:481px) and (max-width:768px) {
+    .sidebar-header {
+        flex-direction: column;
+    }
+    .nav-menu {
+        justify-content: center;
+        margin: 0;
+        flex-direction: column;
+    }
+    .portfolio-header {
+        grid-template-columns: 150px;
+    }
+    .portfolio-title,
+    .portfolio-filter {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        justify-content: center;
+    }
+    .services-grid {
+        grid-template-columns: 300px;
+        gap: 100px;
+        padding-bottom: 100px;
+    }
+    .portfolio-grid {
+        grid-template-columns: 100px;
+        width: 40%;
+        gap: 50px;
+    }
+    .portfolio-title h2 {
+        width: 15%;
+    }
+    .about-section {
+        grid-template-columns: 300px;
+        width: 100%;
+    }
+    .twitter-section {
+        grid-template-columns: 300px;
+    }
+    .team-section {
+        display: flex;
+        flex-direction: column;
+        grid-template-columns: 200px;
+    }
+    .team-content {
+        width: 50%;
+        flex-direction: column;
+        margin-left: 140px;
+        padding: 20px 0 140px;
+    }
+    .team-title {
+        margin-left: 140px;
+    }
+    .team-social {
+        width: 200px;
+    }
+    .team-right {
+        width: 240px;
+        height: 308px;
+    }
+    .testimonials-section {
+        grid-template-columns: 300px;
+    }
+    .contact-section {
+        grid-template-columns: 300px;
+    }
+    .contact-info {
+        flex-direction: column;
+        padding: 20px 0;
+    }
+    .contact-container input {
+        font-size: 20px;
+    }
+    .contact-details {
+        margin-left: 0px;
+    }
+    .contact-submit button {
+        padding: 10px 100px;
+    }
+    .contact-message input {
+        font-size: 50px;
+        height: 150px;
+    }
+    .footer-section {
+        grid-template-columns: 300px;
+        display: flex;
+    }
+    .footer-content {
+        flex-direction: column;
+    }
+}
+
+@media (min-width:769px) and (max-width:920px) {
+    .portfolio-header {
+        grid-template-columns: 650px;
+    }
+    .portfolio-title h2 {
+        width: 100%;
+    }
+    .portfolio-title,
+    .portfolio-filter {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        justify-content: center;
+    }
+    .services-grid {
+        grid-template-columns: 300px 300px;
+        gap: 50px;
+        padding: 100px;
+    }
+    .portfolio-grid {
+        grid-template-columns: 300px 300px;
+        width: 90%;
+        gap: 50px;
+    }
+    .about-section {
+        grid-template-columns: 600px;
+        width: 100%;
+    }
+    .twitter-section {
+        grid-template-columns: 500px;
+    }
+    .team-section {
+        display: flex;
+        flex-direction: column;
+        grid-template-columns: 200px;
+    }
+    .team-content {
+        width: 70%;
+        margin-left: 140px;
+        padding: 20px 0 140px;
+    }
+    .team-title {
+        margin-left: 140px;
+    }
+    .team-social {
+        width: 100%;
+    }
+    .team-right {
+        height: 308px;
+    }
+    .testimonials-section {
+        grid-template-columns: 600px;
+    }
+    .contact-section {
+        grid-template-columns: 600px;
+    }
+    .contact-info {
+        flex-direction: column;
+        padding: 20px 0;
+    }
+    .contact-details {
+        margin-left: 0px;
+    }
+    .contact-submit button {
+        padding: 10px 100px;
+    }
+    .contact-message input {
+        font-size: 50px;
+        height: 150px;
+    }
+    .footer-section {
+        grid-template-columns: 600px;
+    }
+}
+
+@media (min-width:921px) and (max-width:1279px) {
+    .portfolio-header {
+        grid-template-columns: 650px;
+    }
+    .portfolio-title h2 {
+        width: 100%;
+    }
+    .portfolio-title,
+    .portfolio-filter {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        justify-content: center;
+    }
+    .services-grid {
+        grid-template-columns: 300px 300px;
+        gap: 50px;
+        padding: 100px;
+    }
+    .portfolio-grid {
+        grid-template-columns: 300px 300px;
+        width: 90%;
+        gap: 50px;
+    }
+    .about-section {
+        grid-template-columns: 600px;
+    }
+    .twitter-section {
+        grid-template-columns: 500px;
+    }
+    .team-section {
+        display: flex;
+        flex-direction: column;
+        grid-template-columns: 200px;
+    }
+    .team-content {
+        width: 70%;
+        margin-left: 140px;
+        padding: 20px 0 50px;
+    }
+    .team-title {
+        margin-left: 140px;
+    }
+    .team-social {
+        width: 70%;
+    }
+    .team-right {
+        height: 308px;
+    }
+    .testimonials-section {
+        grid-template-columns: 600px;
+    }
+    .contact-section {
+        grid-template-columns: 600px;
+    }
+    .contact-info {
+        flex-direction: column;
+        padding: 20px 0;
+    }
+    .contact-details {
+        margin-left: 0px;
+    }
+    .contact-submit button {
+        padding: 10px 100px;
+    }
+    .contact-message input {
+        font-size: 50px;
+        height: 150px;
+    }
+    .footer-section {
+        grid-template-columns: 600px;
+    }
+}
+
+@media (min-width:1280px) {
+    .portfolio-grid {
+        grid-template-columns: 200px 200px 200px 200px;
+        width: 83%;
+        gap: 105px;
+        justify-content: center;
+    }
+}
